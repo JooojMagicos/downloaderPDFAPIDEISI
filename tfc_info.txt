@@ -1,0 +1,956 @@
+ID: DEISI75
+Título: Plataforma Gestão de Requisitos
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI75.pdf
+------------------------------------
+ID: DEISI77
+Título: Plataforma de subscrição de serviços
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI77.pdf
+------------------------------------
+ID: Aluno82
+Título: Plataforma de Apoio a Projetos de Multiplos Clientes
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Aluno82.pdf
+------------------------------------
+ID: DEISI83
+Título: Plataforma DEISI - Gestão de TFCs (Desenvolvimento)
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI83.pdf
+------------------------------------
+ID: DEISI84
+Título: Plataforma DEISI - Gestão de TFCs (Análise e Testes)
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI84.pdf
+------------------------------------
+ID: DEISI86
+Título: fechadura inteligente
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI86.pdf
+------------------------------------
+ID: Aluno87
+Título: Digital Badges in Education
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Aluno87.pdf
+------------------------------------
+ID: Aluno88
+Título: Plugin DP para IntelliJ
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Aluno88.pdf
+------------------------------------
+ID: DEISI89
+Título: Aplicação móvel para acesso ao Open edX (cursos online)
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI89.pdf
+------------------------------------
+ID: DEISI90
+Título: Content Marketplace platform
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI90.pdf
+------------------------------------
+ID: DEISI91
+Título: Buddy abroad 
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI91.pdf
+------------------------------------
+ID: DEISI92
+Título: Portal Empresarial de Conteúdos e CRM Integrado
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI92.pdf
+------------------------------------
+ID: DEISI93
+Título: Plataforma de Gestão de Identidades e Acessos
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI93.pdf
+------------------------------------
+ID: Aluno94
+Título: Android Quiz Builder v2
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Aluno94.pdf
+------------------------------------
+ID: DEISI95
+Título: Sistema de gestão de produtos com ligação ao InvoiceExpress
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI95.pdf
+------------------------------------
+ID: DEISI96
+Título: Expansão de uma plataforma de automatic assessment tool (AAT)
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI96.pdf
+------------------------------------
+ID: DEISI97
+Título: Sistema de gestão de uma escola de actividades nauticas
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI97.pdf
+------------------------------------
+ID: DEISI99
+Título: Redes de negócios de colaboração e marketing que motivam com incentivos e prémios
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI99.pdf
+------------------------------------
+ID: DEISI100
+Título: Gestão de negócios internacionais
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI100.pdf
+------------------------------------
+ID: DEISI101
+Título: Framework para Rede Colaborativa de Organizações
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI101.pdf
+------------------------------------
+ID: DEISI102
+Título: Agregador multitemático
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI102.pdf
+------------------------------------
+ID: G104
+Título: Aplicão para Gestão do Clube de Corrida e Caminhada
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\G104.pdf
+------------------------------------
+ID: NDEISI106
+Título: Sistema de autenticação para a Bateria Sistémica de Lisboa
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\NDEISI106.pdf
+------------------------------------
+ID: DEISI111
+Título: Análise automática de conversas em redes sociais.
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI111.pdf
+------------------------------------
+ID: G112
+Título: Plataforma de resumos - De estudantes para estudantes 
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\G112.pdf
+------------------------------------
+ID: Empresa114
+Título: Robot-Parte 2: Interacção e Comunicação
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Empresa114.pdf
+------------------------------------
+ID: Empresa117
+Título: Desenvolvimento de várias aplicações solicitadas pelas áreas de negócio
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Empresa117.pdf
+------------------------------------
+ID: G119
+Título: Aplicação para Gestão e Planeamento Técnicos no Terreno
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\G119.pdf
+------------------------------------
+ID: G120
+Título: Matchmaking de Oferta e Procura de serviços
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\G120.pdf
+------------------------------------
+ID: G121
+Título: Optimização de atribuição de equipas para maximizar a capacidade de resposta
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\G121.pdf
+------------------------------------
+ID: DEISI122
+Título: Aplicação de gestão de condomínio usando Python e Django
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI122.pdf
+------------------------------------
+ID: DEISI124
+Título: Aplicação WEB para gestão de inventário de assets informáticos
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI124.pdf
+------------------------------------
+ID: DEISI125
+Título: Aplicação de Gestão Portfolio Aplicacional
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI125.pdf
+------------------------------------
+ID: DEISI132
+Título: Machine Learning para deteção de fraude online de cartões bancários
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI132.pdf
+------------------------------------
+ID: DEISI135
+Título: App4SHM - Aplicação móvel para análise estrutural
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI135.pdf
+------------------------------------
+ID: DEISI136
+Título: Vacqa Mobile - Auxílio ao diagnóstico de medicina veterinária
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI136.pdf
+------------------------------------
+ID: DEISI137
+Título: Plataforma de inquéritos aos alunos
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI137.pdf
+------------------------------------
+ID: DEISI138
+Título: Gestão de centros de investigação
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI138.pdf
+------------------------------------
+ID: DEISI139
+Título: Home Surveilance Kit baseado em Raspberry Pi
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI139.pdf
+------------------------------------
+ID: Aluno142
+Título: Plataforma de gestão de eventos v2
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Aluno142.pdf
+------------------------------------
+ID: DEISI143
+Título: Aplicação de análise e priorização de requisitos
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI143.pdf
+------------------------------------
+ID: Aluno146
+Título: Aplicação móvel para membros de plataforma de gestão de eventos
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Aluno146.pdf
+------------------------------------
+ID: DEISI149
+Título: Traveller's community
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI149.pdf
+------------------------------------
+ID: DEISI152
+Título: Plataforma MentHA: gamification do treino cognitivo e avaliação neuropsicológica
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI152.pdf
+------------------------------------
+ID: DEISI154
+Título: Aplicação para a monitorização e controlo de Drones
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI154.pdf
+------------------------------------
+ID: DEISI155
+Título: Aplicação para a monitorização de missões para Drones
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI155.pdf
+------------------------------------
+ID: DEISI160
+Título: Buddy abroad 
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI160.pdf
+------------------------------------
+ID: DEISI161
+Título: Plataforma de Informação Geográfica para a CM Lisboa
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI161.pdf
+------------------------------------
+ID: DEISI163
+Título: Portal Empresarial de Conteúdos e CRM Integrado
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI163.pdf
+------------------------------------
+ID: DEISI167
+Título: Conteúdos de aprendizagem colaborativos
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI167.pdf
+------------------------------------
+ID: Aluno168
+Título: Ubiquous Quiz Builder
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Aluno168.pdf
+------------------------------------
+ID: G169
+Título: Plataforma de emprego para recém graduados sem experiência profissional
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\G169.pdf
+------------------------------------
+ID: DEISI170
+Título: Classificador de géneros musicais
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI170.pdf
+------------------------------------
+ID: Aluno171
+Título:  BoxIt - Plataforma Geradora de Redes de Computadores Virtuais
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Aluno171.pdf
+------------------------------------
+ID: DEISI173
+Título: Sistema de gestão de uma empresa de atividades náuticas e alojamento 
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI173.pdf
+------------------------------------
+ID: Aluno174
+Título: The price is right
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Aluno174.pdf
+------------------------------------
+ID: G175
+Título: Aplicação Móvel para auxilio de donos de animais de estimação
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\G175.pdf
+------------------------------------
+ID: DEISI176
+Título: Aplicação para a controlo de mapas multispectrais (2D e 3D) a partir de Drones
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI176.pdf
+------------------------------------
+ID: DEISI184
+Título: Telemóvel como instrumento musical em orquestra de computadores em rede
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI184.pdf
+------------------------------------
+ID: DEISI185
+Título: Plataforma para gestão de agrupamento musical
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI185.pdf
+------------------------------------
+ID: DEISI189
+Título: Plugin Drop-Project v2
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI189.pdf
+------------------------------------
+ID: G191
+Título: DEISI ASK
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\G191.pdf
+------------------------------------
+ID: DEISI198
+Título: Pandora - Yet Another Automated Assessment Tool
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI198.pdf
+------------------------------------
+ID: DEISI199
+Título: Android Walk Test App
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI199.pdf
+------------------------------------
+ID: DEISI200
+Título: Plataforma de Gestao da Federação de Andebol
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI200.pdf
+------------------------------------
+ID: DEISI203
+Título: Data Science em Gastronomia Computacional
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI203.pdf
+------------------------------------
+ID: DEISI208
+Título: Chatbot inteligente para implementar sistema de recomendações 
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI208.pdf
+------------------------------------
+ID: DEISI211
+Título: Plataforma de Monitorização de Impressoras 3D de Construção de Casas
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI211.pdf
+------------------------------------
+ID: DEISI212
+Título: Buddy abroad - Front End
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI212.pdf
+------------------------------------
+ID: DEISI213
+Título: Buddy abroad - Back End
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI213.pdf
+------------------------------------
+ID: DEISI214
+Título: BestRide - Front End
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI214.pdf
+------------------------------------
+ID: DEISI216
+Título: Acompanhamento nutricional em farmácias
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI216.pdf
+------------------------------------
+ID: DEISI217
+Título: Site DEISI
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI217.pdf
+------------------------------------
+ID: DEISI218
+Título: Gestão de centros de investigação
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI218.pdf
+------------------------------------
+ID: DEISI219
+Título: App4SHM 2.0
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI219.pdf
+------------------------------------
+ID: DEISI221
+Título: Acompanhamento de processos judiciais
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI221.pdf
+------------------------------------
+ID: DEISI222
+Título: BestRide - back End
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI222.pdf
+------------------------------------
+ID: DEISI223
+Título: Aplicação para gestão de uma AUGI e situação atual na Região da Grande Lisboa
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI223.pdf
+------------------------------------
+ID: DEISI224
+Título: Aplicação de geração de testes a software
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI224.pdf
+------------------------------------
+ID: DEISI225
+Título: PMO, Gestão de Portfólio de Projetos e Releases
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI225.pdf
+------------------------------------
+ID: Aluno228
+Título: Drop-Project para Android
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Aluno228.pdf
+------------------------------------
+ID: DEISI232
+Título: Plataforma de gestão de eventos - v3 (projecto individual)
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI232.pdf
+------------------------------------
+ID: DEISI233
+Título: Aplicação Web para transformação digital do protocolo MentHA
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI233.pdf
+------------------------------------
+ID: DEISI235
+Título: Aplicação Web MenthaCare
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI235.pdf
+------------------------------------
+ID: DEISI237
+Título: Plataforma de gestão financeira para controlo de custos empresariais
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI237.pdf
+------------------------------------
+ID: DEISI239
+Título: Aplicação móvel para avaliação de provas de wakeboard
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI239.pdf
+------------------------------------
+ID: DEISI240
+Título: Software de cálculo para a gestão completa de uma competição de wakeboard
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI240.pdf
+------------------------------------
+ID: DEISI241
+Título: Parque de Estacionamento - Front End
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI241.pdf
+------------------------------------
+ID: DEISI242
+Título: Parque de Estacionamento - Back End
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI242.pdf
+------------------------------------
+ID: DEISI243
+Título: Parque de Estacionamento - Detector de matrículas
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI243.pdf
+------------------------------------
+ID: Aluno244
+Título: UniSpirit- Rede Social Universitária com o objetivo de melhorar o percurso académico
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Aluno244.pdf
+------------------------------------
+ID: Empresa248
+Título: Test Automation - IPA (intelligent process automation) component to support business continuity management 
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Empresa248.pdf
+------------------------------------
+ID: Empresa251
+Título: Aplicação mobile central de apps existentes
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Empresa251.pdf
+------------------------------------
+ID: G254
+Título: Aplicação Web com recurso à ferramenta OutSystems
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\G254.pdf
+------------------------------------
+ID: G255
+Título: Combater o desperdício alimentar e 'controlar' a despensa
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\G255.pdf
+------------------------------------
+ID: DEISI256
+Título:  Tickets  e análise estatística - Front End e Back End
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI256.pdf
+------------------------------------
+ID: DEISI258
+Título: Modelamento multi-agente de interações em grupos sociais.
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI258.pdf
+------------------------------------
+ID: Aluno259
+Título: Aplicação mobile para requisição de livros de uma biblioteca escolar
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Aluno259.pdf
+------------------------------------
+ID: DEISI260
+Título: Desenvolvimento de aplicação WEB em PHP usando o gerador de código PhpMyEDIT
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI260.pdf
+------------------------------------
+ID: DEISI263
+Título: AARO - Auto Avaliação de Risco da Organização
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI263.pdf
+------------------------------------
+ID: DEISI269
+Título: Plataforma para monitorização da temperatura e posição corporal com detecção/alarme de quedas
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI269.pdf
+------------------------------------
+ID: DEISI270
+Título: Sistema para Monitorização de Plantas
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI270.pdf
+------------------------------------
+ID: DEISI271
+Título: Aplicação móvel para registo de revisões de carros
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI271.pdf
+------------------------------------
+ID: DEISI272
+Título: Solução de registo de momentos de avaliação
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI272.pdf
+------------------------------------
+ID: DEISI273
+Título: Loteamentos ilegais, construções clandestinas, AUGI's na área da Grande Lisboa, 
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI273.pdf
+------------------------------------
+ID: DEISI274
+Título: Aplicação para a Gestão de uma Junta de Freguesia
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI274.pdf
+------------------------------------
+ID: DEISI277
+Título: Gestão de distribuição alimentar
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI277.pdf
+------------------------------------
+ID: DEISI278
+Título: ULHT Control Panel
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI278.pdf
+------------------------------------
+ID: DEISI279
+Título: VetOn - Aplicação mobile e web para Hospital Veterinário da Lusófona.
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI279.pdf
+------------------------------------
+ID: DEISI280
+Título: Aplicação móvel para gestão de Personal Trainers
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI280.pdf
+------------------------------------
+ID: DEISI282
+Título: Identificação de Variáveis Abordando o Contexto de Notícias Falsas em Países de Língua Portuguesa (Fake News)
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI282.pdf
+------------------------------------
+ID: DEISI286
+Título: Plataforma Lusofona Arduino
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI286.pdf
+------------------------------------
+ID: DEISI291
+Título: App4SHM - Aplicação móvel para deteção de danos em pontes
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI291.pdf
+------------------------------------
+ID: DEISI292
+Título: Aplicação web para visita virtual e gestão de lojas de um centro comercial
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI292.pdf
+------------------------------------
+ID: G293
+Título: Aplicação móvel para Parques de Campismo
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\G293.pdf
+------------------------------------
+ID: DEISI295
+Título: Aplicação MentHA CARE para cuidadores informais
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI295.pdf
+------------------------------------
+ID: DEISI297
+Título: Aplicação para gestão de competições de wakeboard - frontend
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI297.pdf
+------------------------------------
+ID: DEISI298
+Título: PTR - Poomsae Tournament Refereeing
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI298.pdf
+------------------------------------
+ID: DEISI300
+Título: BestRide 
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI300.pdf
+------------------------------------
+ID: DEISI302
+Título: Robot Process Automation - Componente 1
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI302.pdf
+------------------------------------
+ID: DEISI303
+Título: Robot Process Automation - Componente 2
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI303.pdf
+------------------------------------
+ID: DEISI305
+Título: Plataforma de Solução de Cibersegurança SIEM baseada em Open Source
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI305.pdf
+------------------------------------
+ID: DEISI307
+Título: Sistema para Monitorização de Plantas - Frontend e Backend
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI307.pdf
+------------------------------------
+ID: DEISI308
+Título: ULHT PresCheck - Back-End
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI308.pdf
+------------------------------------
+ID: DEISI309
+Título: ULHT PresCheck - Front-End
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI309.pdf
+------------------------------------
+ID: Empresa310
+Título: SPAutores - Portal de Licenciamento
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Empresa310.pdf
+------------------------------------
+ID: DEISI314
+Título: Aplicação para gestão de competições de wakeboard - backend + frontend PWA	
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI314.pdf
+------------------------------------
+ID: DEISI317
+Título: Plugin DP para alunos - v2
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI317.pdf
+------------------------------------
+ID: DEISI318
+Título: Sistema para Monitorização de Edifícios
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI318.pdf
+------------------------------------
+ID: Empresa319
+Título: AutoMecom Website (Oficina de Reparação de Automóveis)
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Empresa319.pdf
+------------------------------------
+ID: Aluno323
+Título: WebApp em Django 
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Aluno323.pdf
+------------------------------------
+ID: DEISI326
+Título: Dashboard de mobilidade
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI326.pdf
+------------------------------------
+ID: DEISI327
+Título: Uber de transporte de mercadorias
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI327.pdf
+------------------------------------
+ID: DEISI331
+Título:  Aplicação móvel para tele-reabilitação de pacientes com dificuldades motoras/neurológicas
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI331.pdf
+------------------------------------
+ID: Aluno332
+Título: Sensores de Temperatura para HACCP
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Aluno332.pdf
+------------------------------------
+ID: DEISI334
+Título: CVTool - Back-end
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI334.pdf
+------------------------------------
+ID: DEISI335
+Título: CGI Ambassadors
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI335.pdf
+------------------------------------
+ID: DEISI336
+Título: CVTool - CV Capture data
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI336.pdf
+------------------------------------
+ID: DEISI341
+Título: Aplicação de Inteligência Artificial para estudo de prática clínica inovadora
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI341.pdf
+------------------------------------
+ID: DEISI343
+Título: Deteção e mitigação/correção de doenças oculares
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI343.pdf
+------------------------------------
+ID: DEISI345
+Título: Estudo das chamadas de emergência realizadas
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI345.pdf
+------------------------------------
+ID: G348
+Título: Plataforma de gestão para uma  lavandaria e engomadoria
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\G348.pdf
+------------------------------------
+ID: DEISI350
+Título: Add On PHC: Gestão escolar
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI350.pdf
+------------------------------------
+ID: DEISI354
+Título: Aplicação MentHA
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI354.pdf
+------------------------------------
+ID: DEISI1002
+Título: Modelo IA para MISRA-C
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1002.pdf
+------------------------------------
+ID: DEISI1003
+Título: Power Platform Digital Transformation – Robotic Process Automation
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1003.pdf
+------------------------------------
+ID: DEISI1006
+Título: RiverWatcher
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1006.pdf
+------------------------------------
+ID: DEISI1008
+Título: Aplicação móvel para treino de bexiga
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1008.pdf
+------------------------------------
+ID: DEISI1009
+Título: Aplicação móvel para registo da vasculite no reuma.pt
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1009.pdf
+------------------------------------
+ID: DEISI1010
+Título: Aplicação móvel para rastreio de Hepatite C
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1010.pdf
+------------------------------------
+ID: DEISI1011
+Título: Registo e monitorização de níveis de emergência Proteção Civil
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1011.pdf
+------------------------------------
+ID: DEISI1012
+Título: Sistemas de abertura de portas das salas de aulas
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1012.pdf
+------------------------------------
+ID: DEISI1014
+Título: IoT Lab2.0 - CGI - Indústria
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1014.pdf
+------------------------------------
+ID: DEISI1016
+Título: CV Tool - Plataforma de Gestão de CVs
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1016.pdf
+------------------------------------
+ID: DEISI1019
+Título: Gestão de distribuição alimentar
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1019.pdf
+------------------------------------
+ID: Aluno1020
+Título: Arquitetura Inovadora de Microserviços
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Aluno1020.pdf
+------------------------------------
+ID: DEISI1022
+Título: Portal DEISI
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1022.pdf
+------------------------------------
+ID: DEISI1025
+Título: AWS Resource Management : A Private Collaborative Management Portal
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1025.pdf
+------------------------------------
+ID: DEISI1027
+Título: Augmented Business Process Management: A CxO Companion Portal
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1027.pdf
+------------------------------------
+ID: DEISI1028
+Título: Aplicação para monitorização duma central de energia renovável
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1028.pdf
+------------------------------------
+ID: DEISI1030
+Título: Cibersegurança associada aos RPA
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1030.pdf
+------------------------------------
+ID: DEISI1031
+Título: Automação de testes
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1031.pdf
+------------------------------------
+ID: DEISI1034
+Título: Aplicação para gestão de Personal Trainer
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1034.pdf
+------------------------------------
+ID: DEISI1035
+Título: Aplicação Web para gestão de um ginásio
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1035.pdf
+------------------------------------
+ID: DEISI1036
+Título: Uber de transporte de mercadorias
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1036.pdf
+------------------------------------
+ID: DEISI1037
+Título: Plugin DP para Professores
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1037.pdf
+------------------------------------
+ID: DEISI1039
+Título: Otimização de recursos através de análise de chamadas de emergência
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1039.pdf
+------------------------------------
+ID: DEISI1040
+Título: Party Book: plataforma web para organização de festas de aniversário infantis
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1040.pdf
+------------------------------------
+ID: DEISI1042
+Título: O que usuários podem fazer para economizar energia?
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1042.pdf
+------------------------------------
+ID: DEISI1043
+Título: Mobile App: IT4Billing POS
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1043.pdf
+------------------------------------
+ID: DEISI1052
+Título: Aplicação móvel + Rest API de / para análise estatística e produção de resultados
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1052.pdf
+------------------------------------
+ID: G1053
+Título: Integração e migração de softwares legacy 
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\G1053.pdf
+------------------------------------
+ID: DEISI1054
+Título: Estudo de informação de ocupação de solo
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1054.pdf
+------------------------------------
+ID: DEISI1058
+Título: Análise de dados de caudal para apoio na tomada de decisão em sistemas de distribuição de água
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1058.pdf
+------------------------------------
+ID: DEISI1060
+Título: Configurador Software Avionico e gerador de codigo fonte.
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1060.pdf
+------------------------------------
+ID: DEISI1064
+Título: Análise de padrões de compra conjunta para sistemas de recomendação numa online gift store 
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1064.pdf
+------------------------------------
+ID: DEISI1066
+Título: Gestão de Acessos - Academia Cristiano Ronaldo
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1066.pdf
+------------------------------------
+ID: Aluno1068
+Título: Website para Escuteiros
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Aluno1068.pdf
+------------------------------------
+ID: DEISI1069
+Título: Business Continuity Assessment Tool
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1069.pdf
+------------------------------------
+ID: DEISI1070
+Título: Controlo automatico de estufas em hidroponia
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1070.pdf
+------------------------------------
+ID: DEISI1071
+Título: Aplicação MentHA
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1071.pdf
+------------------------------------
+ID: DEISI1072
+Título: Observatório de sustentabilidade de instalações desportivas do Instituto Português do Desporto e Juventude (IPDJ)
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1072.pdf
+------------------------------------
+ID: DEISI1073
+Título: Ferramenta de análise, report e monitorização de indicadores de sustentabilidade e descarbonização para a Agência para Energia (ADENE)
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1073.pdf
+------------------------------------
+ID: G1075
+Título: Aplicação Web para Creche, jardim de infância 
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\G1075.pdf
+------------------------------------
+ID: DEISI1083
+Título: Plugin DP para Alunos - integração com GPT
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1083.pdf
+------------------------------------
+ID: Aluno1085
+Título: Plataforma Lusofona Arduino
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Aluno1085.pdf
+------------------------------------
+ID: DEISI1088
+Título: Análise de padrões de compra conjunta para sistemas de recomendação numa livraria online
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1088.pdf
+------------------------------------
+ID: DEISI1089
+Título: GPT ArgMine
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1089.pdf
+------------------------------------
+ID: DEISI1090
+Título: ALQI-DR: tutor inteligente para estudar interações mediadas por algoritmos
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI1090.pdf
+------------------------------------
+ID: Empresa2001
+Título: Auto Mecom Website ( Oficina de Reparação de Automóveis )
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Empresa2001.pdf
+------------------------------------
+ID: DEISI2005
+Título: Aplicações móveis para reabilitação (Centro de Alcoitão)
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2005.pdf
+------------------------------------
+ID: DEISI2006
+Título: I-Equus: Indicadores para Medicina Veterinária Equídea
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2006.pdf
+------------------------------------
+ID: DEISI2007
+Título: Plataforma e-commerce Shopify
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2007.pdf
+------------------------------------
+ID: DEISI2008
+Título: Desenvolvimento em plataforma LowCode
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2008.pdf
+------------------------------------
+ID: DEISI2018
+Título: IoT Lab2.0 - CGI - Indústria
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2018.pdf
+------------------------------------
+ID: DEISI2025
+Título: Power Platform Digital Transformation – Applications for Process Automation Solutions
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2025.pdf
+------------------------------------
+ID: DEISI2027
+Título: Plataforma de Cibersegurança Inteligente
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2027.pdf
+------------------------------------
+ID: DEISI2029
+Título: Desenvolvimento de uma Interface Gráfica Avançada (IGA) de Configuração de Sistemas Aviónicos Espaciais
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2029.pdf
+------------------------------------
+ID: DEISI2037
+Título: Interface Azure para ERP
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2037.pdf
+------------------------------------
+ID: DEISI2043
+Título: IMOinvestor: Inovação no Investimento Imobiliário - (Front-end - App & Web)
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2043.pdf
+------------------------------------
+ID: DEISI2044
+Título: IMOinvestor: Inovação no Investimento Imobiliário (Back-end)
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2044.pdf
+------------------------------------
+ID: DEISI2048
+Título: Cibersegurança associada aos RPA
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2048.pdf
+------------------------------------
+ID: DEISI2052
+Título: Aplicação móvel para rastreio de Hepatite C
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2052.pdf
+------------------------------------
+ID: DEISI2053
+Título: App4SHM 2.0 - Aplicação móvel para deteção de danos em pontes
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2053.pdf
+------------------------------------
+ID: DEISI2056
+Título: Adventour
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2056.pdf
+------------------------------------
+ID: DEISI2057
+Título: Deteção de fumo e incêndio nas imagens RGB e Infravermelhos (IR) baseada em modelos de aprendizagem profunda e lógica difusa. 
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2057.pdf
+------------------------------------
+ID: DEISI2058
+Título: Classificação de Pacientes e Previsão de Tempos de Espera para Centro Hospitalar através de modelos Machine Learning
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2058.pdf
+------------------------------------
+ID: DEISI2059
+Título: Aplicativo de gerenciamento e extração de dados de documentos para preenchimento automático de formulários
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2059.pdf
+------------------------------------
+ID: Aluno2060
+Título: Aplicar Inteligência Artificial ao movimento da bolsa 
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Aluno2060.pdf
+------------------------------------
+ID: Aluno2061
+Título: Deteção de presença de microplásticos em amostras de água marítima
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Aluno2061.pdf
+------------------------------------
+ID: DEISI2065
+Título: Aplicação de técnicas de análise de dados para deteção de fugas e roturas em sistemas de distribuição de água
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2065.pdf
+------------------------------------
+ID: DEISI2067
+Título: Aplicação para identificação de competências de diretores e alunos da Univ. Lusófona
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2067.pdf
+------------------------------------
+ID: DEISI2069
+Título: SprintLab
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2069.pdf
+------------------------------------
+ID: DEISI2078
+Título: Aplicação para processamento de dados de caudal em sistemas de distribuição de água
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2078.pdf
+------------------------------------
+ID: DEISI2079
+Título: OD - open doors using an APP
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2079.pdf
+------------------------------------
+ID: DEISI2080
+Título: Aplicação móvel para registo e acompanhamento de queixas de mobilidade urbana
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2080.pdf
+------------------------------------
+ID: DEISI2082
+Título: Augmented Business Process Management: A CxO Companion Portal
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2082.pdf
+------------------------------------
+ID: DEISI2098
+Título: Desenvolvimento de uma aplicação de gestão de bases de dados em jardins de infância financiados pela Segurança Social
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2098.pdf
+------------------------------------
+ID: DEISI2105
+Título: Plataforma de Monitorização de Albufeiras
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2105.pdf
+------------------------------------
+ID: DEISI2106
+Título: Plataforma MentHA Digital, Mental Health and Aging
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2106.pdf
+------------------------------------
+ID: DEISI2107
+Título: Aplicação movel para criação e audição de audio-livros infantis
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2107.pdf
+------------------------------------
+ID: Aluno2108
+Título: Aplicação de controlo de assiduidade c/ terminal de picagem
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Aluno2108.pdf
+------------------------------------
+ID: DEISI2109
+Título: Classificação do estado de funcionamento e uma eólica offshore recorrendo a AI
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2109.pdf
+------------------------------------
+ID: DEISI2111
+Título: Plataform BackOffice Uber Mercadorias
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2111.pdf
+------------------------------------
+ID: DEISI2112
+Título: NicePandora
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2112.pdf
+------------------------------------
+ID: DEISI2113
+Título: Utilização de Inteligência Artificial no combate aos comportamentos aditivos e dependências
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2113.pdf
+------------------------------------
+ID: Aluno2114
+Título: Registos Médicos Online
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Aluno2114.pdf
+------------------------------------
+ID: Aluno2115
+Título: Plataforma de Gestão Integrada e Site de Alojamento Local
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Aluno2115.pdf
+------------------------------------
+ID: Aluno2116
+Título: Aplicativo para gestão de voluntários e auxilio de associações de animais
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Aluno2116.pdf
+------------------------------------
+ID: Aluno2117
+Título: Recolha e Gestão de Dados 
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Aluno2117.pdf
+------------------------------------
+ID: DEISI2118
+Título: Desenvolvimento dum Dashboard para Monitorização em Tempo Real da Produção e Consumo de Energia no Campus
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2118.pdf
+------------------------------------
+ID: DEISI2120
+Título: Ferramenta de Anotação
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2120.pdf
+------------------------------------
+ID: DEISI2121
+Título: Análise de reviews em plataformas de e-commerce
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2121.pdf
+------------------------------------
+ID: Aluno2122
+Título: Plataforma de gestão de uma escola de skate
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Aluno2122.pdf
+------------------------------------
+ID: DEISI2125
+Título: Disentanglement in multiparty conversation
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2125.pdf
+------------------------------------
+ID: DEISI2126
+Título: Design and Implementation of a 6G Testbed for Pilot Planning
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2126.pdf
+------------------------------------
+ID: Aluno2129
+Título: Comparação de Estratégias de Marketing Digital Baseadas em Redes Sociais para Pequenas e Médias Empresas (PMEs)
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\Aluno2129.pdf
+------------------------------------
+ID: DEISI2130
+Título: Aplicação móvel para recomendação de carruagens com base em informação de ocupação
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\DEISI2130.pdf
+------------------------------------
+ID: G2131
+Título: Rede Social para a Comunidade Universitaria 
+PDF: C:\Users\csi\IdeaProjects\tfcs\downloads\G2131.pdf
+------------------------------------
